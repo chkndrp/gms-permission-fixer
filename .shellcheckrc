@@ -1,0 +1,4 @@
+# Closest to android's mksh
+shell=ksh
+source-path=SCRIPTDIR
+external-sources=true
